@@ -1,0 +1,8 @@
+{
+  "name": "West Territory 4 - VisitLog",
+  "description": "A comprehensive visitation reporting tool for West Territory 4, featuring internal audit checklists, customer experience recording, and automated PDF reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
